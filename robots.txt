@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedmnakbi.github.io/free-tools/sitemap.xml
